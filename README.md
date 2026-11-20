@@ -101,6 +101,22 @@ The `results` folder contains the outputs of model runs and visualizations:
 
 Tables and figures can be recreated by running the appropriate scripts in the `Table and Figures Code` section.
 
+## Modern run: Wheaton, Illinois
+
+This run covers 1 of the 5,805 sample municipalities with current tools. It uses Cloudflare to-markdown for conversion, Jev 1.14 for judgments, and code for decisions. It makes no OpenAI, Cohere, or GPT calls. It uses no embeddings. Every page chunk passes a Jev screen. Detail questions run on hits only. The runner is `modern/wheaton_run.py`. Logs hold every request and response.
+
+Source: all 31 ordinance articles from the city DocumentCenter, converted to Markdown. The total is 117,971 converter tokens.
+
+Binary answers read as follows: multifamily allowed 0.99, mixed use 0.96, age-restricted housing 0.95, flexible zoning by special permit 0.95. No: flexible zoning by right 0.06, townhouses as an allowed use 0.18, lot-area definition 0.17. No evidence in the code: accessory apartments, affordable mandates, permit caps. Review band: conversion to multifamily 0.39, hearing requirements 0.38.
+
+Lot sizes read as follows: R-1 43,560, R-2 14,000, R-3 10,000, R-4 7,260, and R-5, R-6, and R-7 6,500 each. Confidence reads 0.94 or higher on all seven.
+
+Numerics read as follows: district count 19 at 0.24, longest frontage 125 feet at 0.48, approval steps 5 at 0.18, governing bodies 1 at 0.64, max review wait 60 days at 0.85.
+
+No ground truth ships with this repo, so the file reports answers with confidence, not accuracy. Total model spend is about $0.04.
+
+A converter check ran on Ansonia, Barkhamsted, and Andover schedule pages. On pages with footnote glue such as 600001, flat text returns the right answer at review-band confidence. Pipe tables return it at full confidence.
+
 ## Contact and License
 
 **Contact Information**  

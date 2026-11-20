@@ -1,0 +1,68 @@
+{
+  "status": "ok",
+  "district": "R-1 (R-1 Residential)",
+  "scope": "art1092",
+  "row_present": 0.99,
+  "choice": "43560",
+  "probs": {
+    "v4047": 0.0,
+    "v6070": 0.0,
+    "v43560": 1.0,
+    "v63340": 0.0
+  },
+  "confidence": 1.0,
+  "request": {
+    "model": "jev-1.14.0",
+    "state": {
+      "town": "wheaton",
+      "district": "R-1 (R-1 Residential)",
+      "bulk_text": "Bulk Regulations\n\n\n- 1. A maximum height of thirty-five (35) feet or two and one-half (2\u00bd) stories,\n\n\n\nwhichever is less.\n\n\n2. A minimum lot size.\n\n\na. For single-family dwellings: One (1) acre (43,560 sq. ft.) (4,047 sq. m.).\n\n\nb. For all other uses: One and one-half (1\u00bd) acres (63,340 sq. ft.) (6,070\n\n\nsq. m.)\n\n\n3. A maximum lot coverage of thirty-three and one-third percent (33 1/3%).\n\n\n4. A minimum lot width.\n\n\n\n\n### Page 2\n\na. For single-family dwellings: One hundred twenty-five (125) feet (38.1 m.).\n\n\nb. For all other uses: Three hundred (300) feet (91.44 m.).\n\n\n5. A minimum front yard depth of forty (40) feet (12.19 m).1\n\n\n1 Front and Side Yard Abutting a Street Adjustment Next to Existing Structures:\nWhen a lot abuts, on both sides, lots that have already been developed, the front\nyard applicable to such lot shall be determined by taking the average of the\nsetbacks of the buildings on the two abutting lots. When a lot abuts a lot that has\nalready been developed on one side and a street on the other side, the front or\nside yard abutting a street applicable to such lot shall be determined by taking\nthe average of the setback of the building on the abutting developed lot and the\nrequired front or side yard abutting a street, but in no case shall the front yard be\nless than the setback of the building on the abutting developed lot. If a lot abuts a\ndeveloped lot on one side and a vacant lot on the other side, the front yard\napplicable to such lot shall be determined by taking the average of the setback of\nthe building on the abutting developed lot and the setback of the building on the\nlot immediately adjacent to the vacant lot. Unenclosed, roofed front porches shall\nbe permitted to encroach up to eight (8) feet into a required front or side yard\nabutting a street.\n\n\n6. For side and rear yards see Section 3.4A (5) and (6).\n\n\n- 7. Floor Area Ratio: Forty percent (40%); provided, however, this floor area ratio\nrequirement is applicable only to the construction of residences or additions\nthereto for which building permits have issued on and after October 17, 1989.\n\n\n\n- 8. A minimum lot depth of 132 feet.\n\n\n\n7.3 Standards\n\n\nAll of the property located in this district is subject to the general standards and\nregulations of this ordinance. To conserve space these standards and regulations have\nnot been reprinted in the regulations for each district. Site plan and architectural\napproval (5.5) shall be required for all permitted uses listed in Section 7.1 except 1, 3\nand 4.\n\n\n",
+      "candidates": [
+        "4047",
+        "6070",
+        "43560",
+        "63340"
+      ]
+    },
+    "questions": {
+      "row_present": {
+        "type": "noul",
+        "instructions": "Does `bulk_text` give a minimum lot size for R-1 (R-1 Residential)?"
+      },
+      "min_lot": {
+        "type": "choice",
+        "instructions": "Which candidate is the minimum lot size in square feet for single-family dwellings in R-1 (R-1 Residential)? Read `bulk_text`; acre phrases convert at 43560.",
+        "criteria": {
+          "v4047": "4047",
+          "v6070": "6070",
+          "v43560": "43560",
+          "v63340": "63340"
+        }
+      }
+    }
+  },
+  "response": {
+    "model": "jev-1.14.0",
+    "answers": {
+      "row_present": {
+        "type": "noul",
+        "noul": 0.99
+      },
+      "min_lot": {
+        "type": "choice",
+        "choice": "v43560",
+        "confidence": 1.0,
+        "probabilities": {
+          "v4047": 0.0,
+          "v6070": 0.0,
+          "v43560": 1.0,
+          "v63340": 0.0
+        }
+      }
+    },
+    "usage": {
+      "input_tokens": 1184,
+      "output_tokens": 87
+    }
+  }
+}

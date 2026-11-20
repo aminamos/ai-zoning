@@ -1,0 +1,68 @@
+{
+  "status": "ok",
+  "district": "R-2 (R-2 Residential)",
+  "scope": "art1093",
+  "row_present": 0.99,
+  "choice": "14000",
+  "probs": {
+    "v1300": 0.0,
+    "v6070": 0.0,
+    "v14000": 1.0,
+    "v65340": 0.0
+  },
+  "confidence": 1.0,
+  "request": {
+    "model": "jev-1.14.0",
+    "state": {
+      "town": "wheaton",
+      "district": "R-2 (R-2 Residential)",
+      "bulk_text": "Bulk Regulations\n\n\n1. A maximum height of thirty-five (35) feet or two and one-half (2\u00bd) stories,\nwhichever is less.\n\n\n2. A minimum lot size.\n\n\na. For single-family dwellings: 14,000 sq. ft. (1,300 sq. m.).\n\n\n- b. For all other uses: One and one-half (1\u00bd) acres (65,340 sq. ft.) (6,070 m.)\n\n\n\nsq. m.\n\n\n3. A maximum lot coverage of thirty-three and one-third percent (33 1/3%).\n\n\n4. A minimum lot width of ninety (90) feet (27.43 m.).\n\n\n5. A minimum front yard depth of forty (40) feet (12.19 m.).1\n\n\n\n\n### Page 2\n\n1 Front and Side Yard Abutting a Street Adjustment Next to Existing Structures:\nWhen a lot abuts, on both sides, lots that have already been developed, the front\nyard applicable to such lot shall be determined by taking the average of the\nsetbacks of the buildings on the two abutting lots. When a lot abuts a lot that has\nalready been developed on one side and a street on the other side, the front or\nside yard abutting a street applicable to such lot shall be determined by taking\nthe average of the setback of the building on the abutting developed lot and the\nrequired front or side yard abutting a street, but in no case shall the front yard be\nless than the setback of the building on the abutting developed lot. If a lot abuts a\ndeveloped lot on one side and a vacant lot on the other side, the front yard\napplicable to such lot shall be determined by taking the average of the setback of\nthe building on the abutting developed lot and the setback of the building on the\nlot immediately adjacent to the vacant lot. Unenclosed, roofed front porches shall\nbe permitted to encroach up to eight (8) feet into a required front or side yard\nabutting a street.\n\n\n6. For side and rear yards see Section 3.4A (5) and (6).\n\n\n7. Floor Area Ratio: forty percent (40%); provided, however, this floor area ratio\nrequirement is applicable only to the construction of residences or additions\nthereto for which building permits have issued on and after October 17, 1989.\n\n\n8. A minimum lot depth of 132 feet.\n\n\n8.3 Standards\n\n\nAll of the property in this district is subject to the general standards and regulations of\nthis ordinance. To conserve space these standards and regulations have not been\nreprinted in the regulations for each district. Site plan and architectural approval (5.5)\nshall be required for all permitted uses listed in Section 8.1 except 1, 3, and 4.\n\n\n",
+      "candidates": [
+        "1300",
+        "6070",
+        "14000",
+        "65340"
+      ]
+    },
+    "questions": {
+      "row_present": {
+        "type": "noul",
+        "instructions": "Does `bulk_text` give a minimum lot size for R-2 (R-2 Residential)?"
+      },
+      "min_lot": {
+        "type": "choice",
+        "instructions": "Which candidate is the minimum lot size in square feet for single-family dwellings in R-2 (R-2 Residential)? Read `bulk_text`; acre phrases convert at 43560.",
+        "criteria": {
+          "v1300": "1300",
+          "v6070": "6070",
+          "v14000": "14000",
+          "v65340": "65340"
+        }
+      }
+    }
+  },
+  "response": {
+    "model": "jev-1.14.0",
+    "answers": {
+      "row_present": {
+        "type": "noul",
+        "noul": 0.99
+      },
+      "min_lot": {
+        "type": "choice",
+        "choice": "v14000",
+        "confidence": 1.0,
+        "probabilities": {
+          "v1300": 0.0,
+          "v6070": 0.0,
+          "v14000": 1.0,
+          "v65340": 0.0
+        }
+      }
+    },
+    "usage": {
+      "input_tokens": 1134,
+      "output_tokens": 87
+    }
+  }
+}

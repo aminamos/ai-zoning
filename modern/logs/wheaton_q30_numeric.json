@@ -1,0 +1,95 @@
+{
+  "status": "ok",
+  "qid": "30",
+  "question": "How many mandatory steps are involved in the approval process for a typical new multi-family building?",
+  "scope": [
+    "art1090_p23",
+    "art1090_p20",
+    "art1090_p24",
+    "art1090_p6",
+    "art1090_p5",
+    "art1090_p21"
+  ],
+  "choice": "5",
+  "probs": {
+    "v1": 0.08,
+    "v2": 0.02,
+    "v3": 0.08,
+    "v4": 0.1,
+    "v5": 0.23,
+    "v6": 0.22,
+    "v7": 0.11,
+    "v8": 0.07,
+    "v9": 0.04,
+    "v14": 0.02,
+    "v21": 0.01,
+    "v30": 0.01,
+    "v34": 0.0,
+    "v60": 0.01,
+    "v62": 0.0
+  },
+  "confidence": 0.18,
+  "request": {
+    "model": "jev-1.14.0",
+    "state": {
+      "town": "wheaton",
+      "question": "How many mandatory steps are involved in the approval process for a typical new multi-family building?",
+      "background": "The approval process for constructing a new multi-family building typically involves multiple mandatory steps, each representing a distinct interaction or requirement that a developer must fulfill before construction can begin. Focus on identifying only the core, pre-construction approval steps that are required for all multi-family building projects, from initial application submission to final permit issuance. Each required interaction with a distinct city department or agency should be counted as a separate step, but be careful not to artificially separate closely related actions within a single process. For example, applying for and obtaining a building permit should be considered one step, not two. Be cautious not to include optional or discretionary steps, post-approval activities such as inspections during construction or certificate of occupancy issuance, steps that are only required in specific circumstances or for certain types of properties, or internal processes within departments that don't require direct developer interaction. When analyzing the ordinances, pay close attention to language indicating whether a step is mandatory (e.g., \"shall\", \"must\", \"is required\") versus optional or conditional (e.g., \"may\", \"at the discretion of\", \"if applicable\"). The goal is to identify the minimum number of distinct, mandatory steps that every multi-family building project must go through in the approval process, avoiding redundancy and over-segmentation of closely related actions.",
+      "evidence": "\ndowntown design review process may be conducted concurrently with the\napplicable discretionary review process or downtown design approval may be a\ncondition of approval of the special use permit, non-administrative variation,\nand/or planned unit development.\n\n\nC. Application. The application requirements for downtown design review are setforth in Section 5.5.1, with the exception that all building elevations shall be in\ncolor. In addition, building material samples shall be provided, if required by the\nDirector of Planning & Economic Development or Downtown Design Review\nBoard.\n\n\nD. Authority and Process.\n\n\n- 1. Action by the Director of Planning & Economic Development. Prior to\nissuance of a sign, building, or site development permit, the Director of\nPlanning & Economic Development shall review all complete applications\nfor properties located within the Downtown Design Review Overlay District,\nexcept for single-family dwellings, to determine compliance with all\napplicable zoning requirements and the approved Downtown Design\nGuidelines. Where there are any conflicts between the applicable zoning\nrequirements and the Downtown Design Guidelines, the more restrictive\nshall control. The Director of Planning & Economic Development may\napprove or approve with conditions applications for downtown design review\nwhich, in his/her determination, comply with the Downtown Design Review\nGuidelines. The Director of Planning & Economic Development shall\nforward applications that do not fully comply with the Guidelines for review\nby the Downtown Design Review Board. The decision of the Director of\nPlanning & Economic Development and any conditions shall be issued in\nwriting within seven (7) days of receiving a complete application.\n\n\n\n- 2. Action by the Downtown Design Review Board. The Downtown Design\nReview Board shall consider complete applications that have been\ndetermined by the Director of Planning & Economic Development to not be\nin full compliance with the approved Downtown Design Review Guidelines.\nA meeting to review the application shall be held within fourteen (14) days of\nreceiving a request to appear before the Downtown Design Review Board\nfrom the Director of Planning & Economic Development. In considering\napplications that do not fully comply with the Downtown Design Guidelines,\nthe Downtown Design Review Board shall consider the following factors:\n\n\n\n\n- - a. Compatibility of the proposed development with neighboring\nproperties;\n\n\n\n\n\n- - b. The degree to \n\nor similar documents, which will apply to the Planned Unit Development.\n\n\nf. Proposed dimensions and locations of all principal and accessory buildings.\n\n\ng. Proposed parking areas, driveways, sidewalks, and private streets.\n\n\nh. Proposed landscaping and screening as required by Article VI \"Landscape\nRequirements\" of this Ordinance.\n\n\ni. Location of all machinery, refuse handling and storage areas, or other facilities\nto be stored or maintained outside of completely enclosed buildings.\n\n\nj. Architectural drawings and sketches illustrating the design and character of\nproposed structures.\n\n\nk. A topographic and boundary line map of the development, locating its\nrelationship to surrounding properties.\n\n\nl. Location of utilities.\n\n\nm. Location of recreational and/or open space.\n\n\nn. Existing and proposed storm drainage pattern.\n\n\no. Engineering feasibility studies as necessary.\n\n\n- p. Master sign plan in accordance with Article XXIII \"Signs\" of this\nOrdinance.\n\n\n\n- q. Any other information and data as deemed necessary by the Director of\nPlanning & Economic Development.\n\n\n\nUpon review of said application for completeness, the Director of Planning &\nEconomic Development shall schedule the Planned Unit Development application for a\npublic hearing before the Planning and Zoning Board.\n\n\n3. Staff Review. The staff shall submit their review and recommendationsregarding the proposed Planned Unit Development application to the applicant, Board\nand City Council consecutively prior to consideration of the Planned Unit Development\napplication by said bodies.\n\n\n4. Planning and Zoning Board. The Planning and Zoning Board shall conduct apublic hearing on the Planned Unit Development application. The public hearing shall\nbe as set forth in Section 5.6E of this ordinance. The Planning and Zoning Board shall\nreview the application for compliance with this ordinance.\n\n\n\n\n### Page 21\n\n5. City Council Review. The City Council shall take under advisement therecommendations of the staff, and the Planning and Zoning Board when considering the\nPlanned Unit Development application. The City Council shall approve with or without\nmodifications, or disapprove the Planned Unit Development within sixty (60) days of the\nreceipt of the Planning and Zoning Boards\u2019 recommendations. The City Council may\ngrant a Special Use Permit for a Planned Unit Development in compliance with Section\n5.10 of this ordinance. In addition, the preliminary plat (if required), may be approved\nas provided in Chap\n\n- - c. Whether strict adherence to the guidelines is reasonable and/or\nachievable for the application in question; and/or\n\n\n\n\n\n- - d. Although not in full compliance with the Downtown Design\nGuidelines, the application as proposed will substantially improve the\nappearance and function of the building and/or site and will enhance\nthe character of the downtown.\n\n\n\n\nThe Downtown Design Review Board may, upon a concurring vote of a\nmajority of a quorum, approve, approve with conditions, or deny applications\nfor downtown design review. The decision of the Downtown Design Review\nBoard and any conditions shall be issued in writing.\n\n\nD. Appeals to the City Council. Appeals from the decision of the Downtown DesignReview Board shall be forwarded to the City Council for review within thirty (30)\ndays of the Downtown Design Review Board\u2019s decision. The City Council may\naffirm, or may, by a majority of the City Council, reverse, wholly or in part, or\nmodify the decision of the Downtown Design Review Board. Where an appeal is\nfiled for a property that is also under consideration for a special use permit,\nplanned unit development, and/or variation, the appeal may be heard concurrently\nby the City Council as part of the discretionary review process where downtown\ndesign review was conducted concurrently with other review processes. The City\nCouncil\u2019s decision and any conditions shall be issued in writing.\n\n\nE. Review Standards. Decisions by the Director of Planning & EconomicDevelopment or Downtown Design Review Board shall be based on the\napplicable Downtown Design Guidelines contained within the adopted Downtown\nDesign Guidelines document.\n\n\nF. Emergency Measures. The downtown design review process is not requiredwhen, in the opinion of the Director of Planning & Economic Development, there is\nan actual or immediate danger of collapse or failure of a building or structure, or\npart thereof, which would endanger life or physically damage adjoining property.\nThe Director of Planning & Economic Development may also waive the downtown\ndesign review process, when in his/her opinion the proposed work is of such\nlimited scope so as not to require review.\n\n\nG. Modifications to Downtown Design Approvals. Modifications or changes to adowntown design approval, whether proposed by the property owner or required\nby the City to protect the public health, safety and welfare, shall require an\napplication and approval as if for a new application. Submission of a new\napplication is not \n\n4. The applicant's plan shall provide for adequate utilities, drainage, and other\nnecessary facilities. The site plan and architectural approval process shall\nbe used to determine whether an application adequately meets the\nstandards of this ordinance. It shall not be used to control architectural\nstyle, except as provided in Section 5.11 of this ordinance, or to impose a\nparticular aesthetic viewpoint having no relationship to the requirements of\nthis ordinance.\n\n\nC. Approval\n\n\nIf the Direc"
+    },
+    "questions": {
+      "answer": {
+        "type": "choice",
+        "instructions": "Which candidate answers this: How many mandatory steps are involved in the approval process for a typical new multi-family building? Read `evidence`.",
+        "criteria": {
+          "v1": "1",
+          "v2": "2",
+          "v3": "3",
+          "v4": "4",
+          "v5": "5",
+          "v6": "6",
+          "v7": "7",
+          "v8": "8",
+          "v9": "9",
+          "v14": "14",
+          "v21": "21",
+          "v30": "30",
+          "v34": "34",
+          "v60": "60",
+          "v62": "62"
+        }
+      }
+    }
+  },
+  "response": {
+    "model": "jev-1.14.0",
+    "answers": {
+      "answer": {
+        "type": "choice",
+        "choice": "v5",
+        "confidence": 0.18,
+        "probabilities": {
+          "v1": 0.08,
+          "v2": 0.02,
+          "v3": 0.08,
+          "v4": 0.1,
+          "v5": 0.23,
+          "v6": 0.22,
+          "v7": 0.11,
+          "v8": 0.07,
+          "v9": 0.04,
+          "v14": 0.02,
+          "v21": 0.01,
+          "v30": 0.01,
+          "v34": 0.0,
+          "v60": 0.01,
+          "v62": 0.0
+        }
+      }
+    },
+    "usage": {
+      "input_tokens": 2431,
+      "output_tokens": 144
+    }
+  }
+}

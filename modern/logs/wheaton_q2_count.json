@@ -1,0 +1,78 @@
+{
+  "status": "ok",
+  "qid": "2",
+  "choice": "19",
+  "probs": {
+    "v14": 0.01,
+    "v15": 0.01,
+    "v16": 0.03,
+    "v17": 0.09,
+    "v18": 0.15,
+    "v19": 0.3,
+    "v20": 0.16,
+    "v21": 0.12,
+    "v22": 0.06,
+    "v23": 0.02,
+    "v24": 0.02,
+    "v25": 0.02,
+    "v26": 0.01
+  },
+  "confidence": 0.24,
+  "request": {
+    "model": "jev-1.14.0",
+    "state": {
+      "town": "wheaton",
+      "district_list": "The City of Wheaton, Illinois, is hereby divided into the following zoning districts. The\nfollowing are general descriptions, but not definitions of City zoning districts, which shall\nbe controlled by the specific provisions contained in the articles of each district:\n\n\nR-1 Residential District: A district designed primarily for single-family dwellings with a lotsize of not less than one (1) acre (.405 hectares) per dwelling unit.\n\n\nR-2 Residential District: A district designed primarily for single-family dwellings with a lotsize of not less than 14,000 square feet (1,300.64 sq. m.) per dwelling unit.\n\n\nR-3 Residential District: A district designed primarily for single-family dwellings with a lotsize of not less than 10,000 square feet (929.03 sq. m.) per dwelling unit.\n\n\nR-4 Residential District: A district designed primarily single-family dwellings with a lotsize not less than 7,260 square feet (674.48 sq. m.) per dwelling unit.\n\n\nR-5 Residential District: A district designed primarily for single-family and multiple familydwellings.\n\n\nR-6 Residential District: A district designed for single-family and multiple-familydwellings and limited business uses.\n\n\nR-7 Residential District: A district designed for multiple-family dwellings and limitedbusiness uses.\n\n\nI-1 Institutional District: A district designed for single-family dwellings, institutional andpublic buildings and uses.\n\n\nI-2 Institutional District: A district designed primarily for institutional and public buildingsand uses.\n\n\nO-R Office and Research District: A district designed for business and professionaloffices, and research laboratories.\n\n\nC-1 Local Business District: A district designed to provide for the convenience shoppingof persons residing in adjacent residential areas, and to permit only such uses as are\nnecessary to satisfy most of the basic shopping needs of nearby residents which occur\ndaily or with great frequency and therefore require limited shopping facilities located in\nrelative proximity to places of residence.\n\n\n\n\n### Page 2\n\nC-2 Retail Core Business District: A district designed primarily for those retail useswhich are compatible with a pedestrian shopping area.\n\n\nC-3 General Business District: A district designed to permit most ordinary commercialuses.\n\n\nC-4 CBD Perimeter Commercial District: A district designed to permit use of residentialstructures for limited commercial uses.\n\n\nC-5 Planned Commercial District: A district designed to accommodate retail and servicebusinesses whose service area is not confined to any one neighborhood but from a\nwider trade area\n\n\nD-O Downtown Design Review Overlay District: An overlay district designed forDowntown Wheaton and its periphery.\n\n\nM-1 Manufacturing District: A district designed to permit certain industrial uses.\n\n\nR-R Roosevelt Road Corridor District: A district designed for a mix of commercial, office,and residential uses based on the location of the use along Roosevelt Road. The\nRoosevelt Road District is divided into four subdistricts R-R-1, R-R-2, R-R-3, and R-R-4.\nLess intense development tends to be located in the western portion of the corridor in\nthe R-R-1 and R-R-2 Districts. More intense development tends to be located in the\neastern portion of the corridor in the R-R-3 and R-R-4 Districts."
+    },
+    "questions": {
+      "count": {
+        "type": "choice",
+        "instructions": "How many zoning districts does `district_list` name, including overlays? Count each named district once.",
+        "criteria": {
+          "v14": "14 districts",
+          "v15": "15 districts",
+          "v16": "16 districts",
+          "v17": "17 districts",
+          "v18": "18 districts",
+          "v19": "19 districts",
+          "v20": "20 districts",
+          "v21": "21 districts",
+          "v22": "22 districts",
+          "v23": "23 districts",
+          "v24": "24 districts",
+          "v25": "25 districts",
+          "v26": "26 districts"
+        }
+      }
+    }
+  },
+  "response": {
+    "model": "jev-1.14.0",
+    "answers": {
+      "count": {
+        "type": "choice",
+        "choice": "v19",
+        "confidence": 0.24,
+        "probabilities": {
+          "v14": 0.01,
+          "v15": 0.01,
+          "v16": 0.03,
+          "v17": 0.09,
+          "v18": 0.15,
+          "v19": 0.3,
+          "v20": 0.16,
+          "v21": 0.12,
+          "v22": 0.06,
+          "v23": 0.02,
+          "v24": 0.02,
+          "v25": 0.02,
+          "v26": 0.01
+        }
+      }
+    },
+    "usage": {
+      "input_tokens": 1256,
+      "output_tokens": 136
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "status": "ok",
+  "district": "R-5 (R-5 Residential)",
+  "scope": "art1096",
+  "row_present": 0.98,
+  "choice": "6500",
+  "probs": {
+    "v1000": 0.0,
+    "v1320": 0.0,
+    "v3000": 0.0,
+    "v3037": 0.0,
+    "v6070": 0.0,
+    "v6500": 1.0,
+    "v8000": 0.0,
+    "v8094": 0.0,
+    "v14520": 0.0,
+    "v32670": 0.0,
+    "v65340": 0.0,
+    "v87120": 0.0,
+    "v130680": 0.0
+  },
+  "confidence": 1.0,
+  "request": {
+    "model": "jev-1.14.0",
+    "state": {
+      "town": "wheaton",
+      "district": "R-5 (R-5 Residential)",
+      "bulk_text": "Bulk Regulations\n\n\n1. A maximum height of forty (40) feet (12.19 m.) or three and one-half (3\u00bd) stories,\n\n\nwhichever is less.\n\n\n2. A minimum lot size.\n\n\na. For single-family dwellings: 6,500 sq. ft. (603.87 sq. m.).\n\n\nb. For a historical and architectural education center: One-third (1/3) acre\n(14,520 sq. ft.) (1,349.44 sq. m.).\n\n\n\n\n### Page 2\n\nc. For multiple-family dwellings: 3,000 sq. ft. (278.71 sq. m.) per dwelling unit,\n\n\nplus an additional 1,000 sq. ft. (92.9 sq. m.) for each dwelling unit which\ncontains more than two bedrooms, minus 1,000 sq. ft. (92.2 sq. m.) for each\nefficiency unit, with a minimum lot size of 8,000 sq. ft. (743 sq. m.).\n\n\nd. For Senior Housing Developments: Independent and Assisted Living Units,\n(assuming no more than two bedrooms per dwelling unit) 2,040 sq. ft.\n(189.52 sq. m.) per dwelling unit, minus 674 sq. ft. for each efficiency unit\n(the number of efficiency units shall be limited to no more than 50 percent of\nthe total number of dwelling units) ; plus Skilled Care Units, 1,320 sq. ft.\n(122.63 sq. m.) per bed, all with a minimum of two (2) acres (87,120 sq. ft.)\n(8,094 sq. m.) per lot.\n\n\ne. For buildings primarily devoted to religious worship: 0.75 acres (32,670 sq.\nft.) (3,037 sq. m.).\n\n\nf. For all other uses: One and one half (1\u00bd acres) (65,340 sq. ft.) (6,070 sq.\nm.).\n\n\n3. A maximum lot coverage of forty percent (40%).\n\n\n4. A minimum lot width of fifty (50) feet (15.24 m.).\n\n\n5. A minimum front yard depth of twenty-five (25) feet (7.62 m.).1\n\n\n1 Front and Side Yard Abutting a Street Adjustment Next to Existing Structures:\nWhen a lot abuts, on both sides, lots that have already been developed, the front\nyard applicable to such lot shall be determined by taking the average of the\nsetbacks of the buildings on the two abutting lots. When a lot abuts a lot that has\nalready been developed on one side and a street on the other side, the front or\nside yard abutting a street applicable to such lot shall be determined by taking\nthe average of the setback of the building on the abutting developed lot and the\nrequired front or side yard abutting a street, but in no case shall the front yard be\nless than the setback of the building on the abutting developed lot. If a lot abuts a\ndeveloped lot on one side and a vacant lot on the other side, the front yard\napplicable to such lot shall be determined by taking the average of the setback of\nthe building on the abutting developed lot and the setback of the building on the\nlot immediately adjacent to the vacant lot. Unenclosed, roofed front porches shall\nbe permitted to encroach up to eight (8) feet into a required front or side yard\nabutting a street.\n\n\n6. For side and rear yards see Section 3.4A (5) and (6).\n\n\n7. A minimum usable open space.\n\n\na. For single-family dwellings: Five hundred (500) square feet (46.5 sq. m.).\n\n\n\n\n### Page 3\n\nb. For multiple-family dwellings: Two hundred seventy-five (275) sq. ft. (125.5\nsq. m.) per dwelling unit.\n\n\nc. For Senior Housing Developments: Independent and Assisted Living Units,\nTwo hundred seventy-five (275) sq. ft. (25.5 sq. m.) per dwelling unit; Skilled\nCare Units, Seventy-five (75) sq. ft. (6.9 sq. m.) per bed.\n\n\nd. For all other uses: Five hundred (500) sq. ft. (46.5 sq. m.).\n\n\n- 8. Floor Area Ratio for single-family dwellings: 40 percent (40%); provided, however,\nthis floor area ratio requirement is applicable only to the construction of residences\nor additions thereto for which building permits have issued on and after October\n17, 1989\n\n\n\n- 9. A minimum lot depth of 132 feet.\n\n\n\n11.3 Standards\n\n\nAll of the property located in this district is subject to the general standards and\nregulations in this ordinance. To conserve space these standards and regulations have\nnot been reprinted in the regulations for each district. Site plan and architectural\napproval (5.5) shall be required for all permitted uses listed in Section 11.1 except 1, 3,\n4, and 5. Downtown design review in accordance with Section 5.12 shall be required for\nall uses except single-family dwellings located within the Downtown Design Review\nOverlay District.\n\n\n",
+      "candidates": [
+        "1000",
+        "1320",
+        "3000",
+        "3037",
+        "6070",
+        "6500",
+        "8000",
+        "8094",
+        "14520",
+        "32670",
+        "65340",
+        "87120",
+        "130680"
+      ]
+    },
+    "questions": {
+      "row_present": {
+        "type": "noul",
+        "instructions": "Does `bulk_text` give a minimum lot size for R-5 (R-5 Residential)?"
+      },
+      "min_lot": {
+        "type": "choice",
+        "instructions": "Which candidate is the minimum lot size in square feet for single-family dwellings in R-5 (R-5 Residential)? Read `bulk_text`; acre phrases convert at 43560.",
+        "criteria": {
+          "v1000": "1000",
+          "v1320": "1320",
+          "v3000": "3000",
+          "v3037": "3037",
+          "v6070": "6070",
+          "v6500": "6500",
+          "v8000": "8000",
+          "v8094": "8094",
+          "v14520": "14520",
+          "v32670": "32670",
+          "v65340": "65340",
+          "v87120": "87120",
+          "v130680": "130680 square feet (from '3) acre')"
+        }
+      }
+    }
+  },
+  "response": {
+    "model": "jev-1.14.0",
+    "answers": {
+      "row_present": {
+        "type": "noul",
+        "noul": 0.98
+      },
+      "min_lot": {
+        "type": "choice",
+        "choice": "v6500",
+        "confidence": 1.0,
+        "probabilities": {
+          "v1000": 0.0,
+          "v1320": 0.0,
+          "v3000": 0.0,
+          "v3037": 0.0,
+          "v6070": 0.0,
+          "v6500": 1.0,
+          "v8000": 0.0,
+          "v8094": 0.0,
+          "v14520": 0.0,
+          "v32670": 0.0,
+          "v65340": 0.0,
+          "v87120": 0.0,
+          "v130680": 0.0
+        }
+      }
+    },
+    "usage": {
+      "input_tokens": 1979,
+      "output_tokens": 189
+    }
+  }
+}

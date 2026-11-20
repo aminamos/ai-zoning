@@ -1,0 +1,80 @@
+{
+  "status": "ok",
+  "district": "R-4 (R-4 Residential)",
+  "scope": "art1095",
+  "row_present": 0.98,
+  "choice": "7260",
+  "probs": {
+    "v4048": 0.0,
+    "v6070": 0.0,
+    "v7260": 1.0,
+    "v14520": 0.0,
+    "v43560": 0.0,
+    "v65340": 0.0,
+    "v130680": 0.0
+  },
+  "confidence": 1.0,
+  "request": {
+    "model": "jev-1.14.0",
+    "state": {
+      "town": "wheaton",
+      "district": "R-4 (R-4 Residential)",
+      "bulk_text": "Bulk Regulations\n\n\n1. A maximum height of thirty-five (35) feet or two and one-half (2\u00bd) stories,\n\n\nwhichever is less.\n\n\n2. A minimum lot size\n\n\na. For single-family dwellings: 7,260 sq. ft. (674.5 sq. m.).\n\n\nb. For a historical and architectural education center: One-third (1/3) acre\n\n\n(14,520 sq. ft.) (1,349.44 sq. m.).\n\n\nc. For nursery schools: One (1) acre (43,560 sq. ft.) (4,048 sq. m.) and adjacent\nto an arterial street.\n\n\nd. For all other uses: One and one-half (1\u00bd) acres (65,340 sq. ft.) (6,070 sq.\n\n\nm.).\n\n\n3. A maximum lot coverage of thirty-three and one-third percent (331/3%).\n\n\n\n\n### Page 2\n\n4. A minimum lot width of sixty (60) feet (18.29 m.).\n\n\n5. A minimum front yard depth of thirty (30) feet (9.14 m.).1\n\n\n1 Front and Side Yard Abutting a Street Adjustment Next to Existing Structures:\nWhen a lot abuts, on both sides, lots that have already been developed, the front\nyard applicable to such lot shall be determined by taking the average of the\nsetbacks of the buildings on the two abutting lots. When a lot abuts a lot that has\nalready been developed on one side and a street on the other side, the front or\nside yard abutting a street applicable to such lot shall be determined by taking\nthe average of the setback of the building on the abutting developed lot and the\nrequired front or side yard abutting a street, but in no case shall the front yard be\nless than the setback of the building on the abutting developed lot. If a lot abuts a\ndeveloped lot on one side and a vacant lot on the other side, the front yard\napplicable to such lot shall be determined by taking the average of the setback of\nthe building on the abutting developed lot and the setback of the building on the\nlot immediately adjacent to the vacant lot. Unenclosed, roofed front porches shall\nbe permitted to encroach up to eight (8) feet into a required front or side yard\nabutting a street.\n\n\n6. For side and rear yards see Section 3.4A (5) and (6).\n\n\n- 7. Floor Area Ratio: Forty percent (40%); provided however, this floor area ratio\nrequirement is applicable only to the construction of residences or additions\nthereto for which building permits have issued on and after October 17, 1989.\n\n\n\n- 8. A minimum lot depth of 132 feet.\n\n\n\n10.3 Standards\n\n\nAll of the property located in this district is subject to the general standards and\nregulations in this ordinance. To conserve space these standards and regulations have\nnot been reprinted in the regulations for each district. Site plan and architectural\napproval (5.5) shall be required for all uses listed in Section 10.1 except 1, 3, and 4.\n\n\n",
+      "candidates": [
+        "4048",
+        "6070",
+        "7260",
+        "14520",
+        "43560",
+        "65340",
+        "130680"
+      ]
+    },
+    "questions": {
+      "row_present": {
+        "type": "noul",
+        "instructions": "Does `bulk_text` give a minimum lot size for R-4 (R-4 Residential)?"
+      },
+      "min_lot": {
+        "type": "choice",
+        "instructions": "Which candidate is the minimum lot size in square feet for single-family dwellings in R-4 (R-4 Residential)? Read `bulk_text`; acre phrases convert at 43560.",
+        "criteria": {
+          "v4048": "4048",
+          "v6070": "6070",
+          "v7260": "7260",
+          "v14520": "14520",
+          "v43560": "43560",
+          "v65340": "65340",
+          "v130680": "130680 square feet (from '3) acre')"
+        }
+      }
+    }
+  },
+  "response": {
+    "model": "jev-1.14.0",
+    "answers": {
+      "row_present": {
+        "type": "noul",
+        "noul": 0.98
+      },
+      "min_lot": {
+        "type": "choice",
+        "choice": "v7260",
+        "confidence": 1.0,
+        "probabilities": {
+          "v4048": 0.0,
+          "v6070": 0.0,
+          "v7260": 1.0,
+          "v14520": 0.0,
+          "v43560": 0.0,
+          "v65340": 0.0,
+          "v130680": 0.0
+        }
+      }
+    },
+    "usage": {
+      "input_tokens": 1317,
+      "output_tokens": 122
+    }
+  }
+}

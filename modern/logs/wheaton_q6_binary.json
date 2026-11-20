@@ -1,0 +1,41 @@
+{
+  "status": "ok",
+  "qid": "6",
+  "question": "Is multi-family housing listed as allowed through conversion (of either single family homes or non residential buildings",
+  "scope": [
+    "art1087_p11"
+  ],
+  "prob_yes": 0.39,
+  "request": {
+    "model": "jev-1.14.0",
+    "state": {
+      "town": "wheaton",
+      "question": "Is multi-family housing listed as allowed through conversion (of either single family homes or non residential buildings)?",
+      "background": "The development of multifamily housing through the conversion of existing buildings encompasses two primary approaches: transforming single-family or two-family houses into structures with at least three units, and repurposing non-residential buildings, such as mills, other industrial buildings, schools, and municipal buildings, for multi-family residential use. This is different from the ability to construct new multi-family housing. The conversion of non-residential structures often occurs through designated overlay districts, like Mill Conversion Overlay Districts, or within industrial zones, whereas the conversion of houses to accommodate more units typically takes place in residential or business districts. The question does not count the conversion of single-family homes into two-family dwellings as allowing conversion to multi-family dwellings because multi-family is defined as having at least three units. If the conversion requires a special permit then we consider that as allowing conversion.  Assisted living facilities, congregate care homes, dormitories, and lodging houses are not considered multi-family housing. The allowance of multi-family housing does not imply the allowance of the conversion to multi-family housing. You must search for an explicit statement allowing the conversion to multi-family housing from another type of structure. If you do not find any mention of conversions in the context then you assume the answer is 'NO'.",
+      "hit_0_art1087_p11": "\nLot, Zoning: A single tract of land in common ownership located within a single block,which is used or occupied for any principal use, whether permitted, special or\nnonconforming. A \"Zoning Lot\" need not coincide with a Lot of Record, and may consist\nof:\n\n\n1. A single Lot of Record;\n\n\n2. A portion of a Lot of Record;\n\n\n3. A combination of complete Lots of Record; of complete Lots of Record and\nportions of Lots of Record; or of portions of Lots of Record; and/or\n\n\n4. A piece of property described by metes and bounds.\n\n\nMasonry Materials: Shall mean and include brick, pre-cast concrete, textured concreteblock, stone, or other masonry material of equal characteristics. The term Masonry\nMaterials does include brick and stone veneer. The term Masonry Materials does not\ninclude stucco, whether cementitious or synthetic or cementitious siding or panels.\n\n\nMinimum Setback: See Setback, Minimum.\n\n\nMortuary: A funeral home.\n\n\nMotor Home, Mini Motor Home, or Van Camper: A self-contained motor vehicle, notused commercially, designed or permanently converted to provide living quarters for\nrecreational, camping or travel use, with direct walk-through access to the living\nquarters from the driver's seat.\n\n\nMoving Sign: Any sign, all or part of which moves, rotates or gives the illusion ofmovement.\n\n\nMultiple Family Dwelling: Any building or portion thereof providing two (2) or moreseparate dwelling units.\n\n\nMultiple-Family Dwellings: Reuse of Existing Non-Residential Buildings: Repurposingan existing commercial or office building for a residential function with two or more\ndwelling units while retaining the original structure, overall design, and architectural\nelements of the exterior.\n\n\nNameplate: Any sign not exceeding 929 square centimeters (one (1) square foot) inarea indicating the name and/or address of each occupant, and, where applicable, a\nprofessional status, but not indicating a product or business.\n\n\nNon-Residential Use or Building: Any use or building other than a residential use orbuilding.\n\n\nNoxious Matter: A substance which is capable of causing injury to living organisms bychemical reaction or is capable of causing detrimental effects on the physical well-being\nof individuals.\n\n\n\n\n### Page 12\n\nNursery School: A child care facility receiving more than eight children for daytime careduring all or part of the day. The term \"nursery school\" includes facilities called \"day\ncare centers\", \"child care centers\", \u201cday nurseries\", \"kindergartens\", and \"play groups\",\nwith or without stated educational purposes.\n\n\nThe term does not include (a) kindergartens or nursery schools or other daytime\nprograms operated by public or private elementary school systems or secondary level\nschool units or institutions of higher learning; (b) facilities operated in connection with a\nshopping center or service, or other similar facility, where transient children are cared\nfor temporarily while parents or custodians of the children are occupied on the\npremises, or are in the immediate vicinity and readily available; (c) special activities\nprograms, including athletics, crafts instruction and similar activities conducted on an\norganized and periodic basis by civic, charitable and governmental organizations.\n\n\nOdor Threshold: A concentration of odorous substance in the air which will produce anodor sensation.\n\n\nOffice: See Business and Professional Offices.\n\n\nOutbuilding: A business or commercial use part of, but not attached to, the main unifiedcenter, which may or may not be on a separate subdivided lot.\n\n\nOutdoor Storage: The storage of goods and materials outside of any building orstructure, but not including storage of a temporary or emergency nature.\n\n\nOutdoor Storage Unit, Temporary Portable: A temporary outdoor portable storage unitmeans any unit including but not limited to, a trailer, box, or shipping container, which is\ntypically rented to owners or occupants of property for their temporary outdoor storage\nuse and which is delivered and removed"
+    },
+    "questions": {
+      "answer": {
+        "type": "noul",
+        "instructions": "Is the answer yes: Is multi-family housing listed as allowed through conversion (of either single family homes or non residential buildings)?",
+        "criteria": {
+          "true": "the excerpts state the use or rule is allowed or required",
+          "false": "the excerpts are silent or state it is not allowed"
+        }
+      }
+    }
+  },
+  "response": {
+    "model": "jev-1.14.0",
+    "answers": {
+      "answer": {
+        "type": "noul",
+        "noul": 0.39
+      }
+    },
+    "usage": {
+      "input_tokens": 1523,
+      "output_tokens": 20
+    }
+  }
+}
