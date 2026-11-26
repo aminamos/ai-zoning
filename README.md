@@ -103,19 +103,74 @@ Tables and figures can be recreated by running the appropriate scripts in the `T
 
 ## Modern run: Wheaton, Illinois
 
-This run covers 1 of the 5,805 sample municipalities with current tools. It uses Cloudflare to-markdown for conversion, Jev 1.14 for judgments, and code for decisions. It makes no OpenAI, Cohere, or GPT calls. It uses no embeddings. Every page chunk passes a Jev screen. Detail questions run on hits only. The runner is `modern/wheaton_run.py`. Logs hold every request and response.
+This run tests whether a 2026 non-LLM stack can replace the original OpenAI embeddings plus GPT-3.5 and GPT-4 pipeline on 1 of the 5,805 sample municipalities.
 
-Source: all 31 ordinance articles from the city DocumentCenter, converted to Markdown. The total is 117,971 converter tokens.
+### Pipeline and cost
 
-Binary answers read as follows: multifamily allowed 0.99, mixed use 0.96, age-restricted housing 0.95, flexible zoning by special permit 0.95. No: flexible zoning by right 0.06, townhouses as an allowed use 0.18, lot-area definition 0.17. No evidence in the code: accessory apartments, affordable mandates, permit caps. Review band: conversion to multifamily 0.39, hearing requirements 0.38.
+The runner is `modern/wheaton_run.py`. It converts ordinance PDFs with Cloudflare `to-markdown`, filters pages with TypeSafe Jev 1.14 `Noul` screens, and extracts values with Jev 1.14 `Choice` probes. It uses no OpenAI calls, no Cohere calls, and no vector embeddings. Every request and response is saved under `modern/logs/`.
 
-Lot sizes read as follows: R-1 43,560, R-2 14,000, R-3 10,000, R-4 7,260, and R-5, R-6, and R-7 6,500 each. Confidence reads 0.94 or higher on all seven.
+| Component | Original 2023 stack | Modern 2026 run |
+| --- | --- | --- |
+| Document parsing | Raw text extraction | Cloudflare `to-markdown` |
+| Page retrieval | OpenAI embeddings | Jev 1.14 `Noul` screen on every chunk |
+| Answer extraction | GPT-3.5 and GPT-4 | Jev 1.14 `Choice` on hit chunks only |
+| Ground truth | None shipped | Confidence scores only, no accuracy label |
+| Model spend | Not recorded per town | About $0.04 for Wheaton |
 
-Numerics read as follows: district count 19 at 0.24, longest frontage 125 feet at 0.48, approval steps 5 at 0.18, governing bodies 1 at 0.64, max review wait 60 days at 0.85.
+Source input covers all 31 ordinance articles from the city DocumentCenter, converted to 117,971 Markdown tokens.
 
-No ground truth ships with this repo, so the file reports answers with confidence, not accuracy. Total model spend is about $0.04.
+### Binary and numeric results
 
-A converter check ran on Ansonia, Barkhamsted, and Andover schedule pages. On pages with footnote glue such as 600001, flat text returns the right answer at review-band confidence. Pipe tables return it at full confidence.
+Binary questions at high confidence:
+
+| Question | Answer | Confidence |
+| --- | --- | --- |
+| Multifamily allowed | Yes | 0.99 |
+| Mixed use allowed | Yes | 0.96 |
+| Age-restricted housing | Yes | 0.95 |
+| Flexible zoning by special permit | Yes | 0.95 |
+| Flexible zoning by right | No | 0.06 |
+| Townhouses as an allowed use | No | 0.18 |
+| Lot-area definition present | No | 0.17 |
+| Conversion to multifamily | Review band | 0.39 |
+| Hearing requirements | Review band | 0.38 |
+| Accessory apartments | No evidence in code | N/A |
+| Affordable mandates | No evidence in code | N/A |
+| Permit caps | No evidence in code | N/A |
+
+Minimum lot sizes for residential districts:
+
+| District | Lot size in sq ft | Confidence |
+| --- | --- | --- |
+| R-1 | 43,560 | 0.94 or higher |
+| R-2 | 14,000 | 0.94 or higher |
+| R-3 | 10,000 | 0.94 or higher |
+| R-4 | 7,260 | 0.94 or higher |
+| R-5 | 6,500 | 0.94 or higher |
+| R-6 | 6,500 | 0.94 or higher |
+| R-7 | 6,500 | 0.94 or higher |
+
+Other numeric questions:
+
+| Question | Answer | Confidence |
+| --- | --- | --- |
+| District count | 19 | 0.24 |
+| Longest frontage | 125 feet | 0.48 |
+| Approval steps | 5 | 0.18 |
+| Governing bodies | 1 | 0.64 |
+| Max review wait | 60 days | 0.85 |
+
+### Converter check on schedule tables
+
+A separate converter check ran on Ansonia, Barkhamsted, and Andover schedule pages. On pages with footnote glue such as `600001`, flat text returns the right answer at review-band confidence. Pipe tables return the right answer at full confidence.
+
+### Run the modern script
+
+Set `TYPESAFE_API_KEY` in `.env`, then run:
+
+```bash
+python3 modern/wheaton_run.py
+```
 
 ## Contact and License
 
